@@ -17,7 +17,7 @@ namespace Gautam_23SOEIT11603_LL5
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new Tutorial_5.Form4());
+            Application.Run(new Tutorial_6.Form3());
         }
     }
 }
