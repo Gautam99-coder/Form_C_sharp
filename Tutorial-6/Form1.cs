@@ -82,5 +82,10 @@ namespace Gautam_23SOEIT11603_LL5.Tutorial_6
         {
 
         }
+
+        private void groupBox1_Enter(object sender, EventArgs e)
+        {
+
+        }
     }
 }
