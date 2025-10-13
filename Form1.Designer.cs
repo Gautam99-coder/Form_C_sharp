@@ -206,6 +206,7 @@
             this.deletebtn.TabIndex = 32;
             this.deletebtn.Text = "Delete";
             this.deletebtn.UseVisualStyleBackColor = true;
+            this.deletebtn.Click += new System.EventHandler(this.deletebtn_Click);
             // 
             // insertBtn
             // 
