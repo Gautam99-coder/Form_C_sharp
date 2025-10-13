@@ -38,14 +38,20 @@ namespace Gautam_23SOEIT11603_LL5.Tutorial_9
                 try
                 {
                     con.Open();
-                    string query = "INSERT INTO Profile (Id, name, age) VALUES (@id, @name, @age)";
+                    int newId = 1;
+                    using (SqlCommand getMaxCmd = new SqlCommand("SELECT ISNULL(MAX(Id), 0) + 1 FROM profile", con))
+                    {
+                        newId = (int)getMaxCmd.ExecuteScalar();
+                    }
+
+                    string query = "INSERT INTO profile (Id, name, age) VALUES (@id, @name, @age)";
                     using (SqlCommand cmd = new SqlCommand(query, con))
                     {
-                        cmd.Parameters.AddWithValue("@id", 1);   // you must track IDs yourself
+                        cmd.Parameters.AddWithValue("@id", newId);
                         cmd.Parameters.AddWithValue("@name", name);
                         cmd.Parameters.AddWithValue("@age", age);
 
-                    int rows = cmd.ExecuteNonQuery();
+                        int rows = cmd.ExecuteNonQuery();
 
                         if (rows > 0)
                         {
