@@ -36,11 +36,11 @@ namespace Gautam_23SOEIT11603_LL5
             }
 
             // Collect Gender
-            string gender = "";
-            if (radioButton1.Checked)
-                gender = "Male";
-            else if (radioButton2.Checked)
-                gender = "Female";
+            //string gender = "";
+            //if (radioButton1.Checked)
+            //    gender = "Male";
+            //else if (radioButton2.Checked)
+            //    gender = "Female";
 
             // Validate before showing
             //if (string.IsNullOrEmpty(name) || string.IsNullOrEmpty(password) || string.IsNullOrEmpty(gender))
